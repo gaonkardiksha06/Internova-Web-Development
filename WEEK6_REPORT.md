@@ -34,8 +34,8 @@ Add desktop, tablet, and mobile screenshots of the homepage and filtering/form i
 
 ## Repository and Live Website
 
-- GitHub Repository Link: _Add public repository URL_
-- Live GitHub Pages Link: _Add deployed website URL_
+- GitHub Repository Link: https://github.com/gaonkardiksha06/Internova-Web-Development
+- Live GitHub Pages Link: _Enable GitHub Pages, then add the deployed URL_
 
 ## Challenges Faced
 
