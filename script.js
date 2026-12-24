@@ -44,7 +44,7 @@ function createOpportunityCard(opportunity) {
 }
 
 function filterJobs(category = "All", keyword = "", location = "") {
-    const normalizedKeyword = keyword.trim().toLower();
+    const normalizedKeyword = keyword.trim().toLowerCase();
     const visible = opportunities.filter(opportunity => {
         const categoryMatches = category === "All" || opportunity.category === category;
         const keywordMatches = !normalizedKeyword ||
