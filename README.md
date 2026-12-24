@@ -1,6 +1,6 @@
-# CareerBridge
+# CareerBridge - Week 6 Final Project
 
-CareerBridge is a responsive internship and entry-level job portal created for the InternNova 2.0 Week 4 Web Development final project.
+CareerBridge is a responsive internship and entry-level job portal developed as the InternNova 2.0 Week 6 Git, GitHub, and final web-development project.
 
 ## Features
 
@@ -18,6 +18,7 @@ CareerBridge is a responsive internship and entry-level job portal created for t
 - CSS3 (Flexbox, Grid, media queries)
 - JavaScript (DOM manipulation and event handling)
 - Git and GitHub
+- Object and array-based JavaScript data
 
 ## Run locally
 
@@ -35,9 +36,10 @@ Then visit `http://localhost:8000`.
 - `styles.css` - styling and responsive layouts
 - `script.js` - interactions and form validation
 - `PROJECT_PLAN.md` - Task 1 planning
-- `PROJECT_REPORT.md` - presentation/report
+- `PROJECT_REPORT.md` - Week 4 presentation/report
+- `WEEK6_REPORT.md` - final project, Git/GitHub, and reflection report
 - `REFLECTION.md` - final reflection
 
 ## Deployment
 
-The project is ready for GitHub Pages. Publish the repository and enable Pages from repository Settings > Pages using the repository's root as the source.
+Publish this repository publicly and enable GitHub Pages from repository Settings > Pages using the repository root as the source. Replace repository and live links in `WEEK6_REPORT.md` before submission.
