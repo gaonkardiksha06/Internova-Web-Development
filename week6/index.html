@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CareerBridge helps students discover internships and entry-level opportunities.">
+    <title>CareerBridge | Find Your Next Opportunity</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="CareerBridge home">Career<span>Bridge</span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#jobs">Jobs</a></li>
+                <li><a href="#companies">Companies</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#apply">Apply</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow">Internships &amp; entry-level jobs</p>
+                    <h1>Build experience.<br><span>Build your future.</span></h1>
+                    <p>Discover opportunities matched to your interests and take the next step in your career.</p>
+                    <form class="search-form" id="job-search" role="search">
+                        <label class="sr-only" for="search-keyword">Job keyword</label>
+                        <input id="search-keyword" name="keyword" type="search" placeholder="Role or keyword" required>
+                        <label class="sr-only" for="search-location">Location</label>
+                        <select id="search-location" name="location">
+                            <option value="">Any location</option>
+                            <option value="Remote">Remote</option>
+                            <option value="Bengaluru">Bengaluru</option>
+                            <option value="Mumbai">Mumbai</option>
+                        </select>
+                        <button type="submit">Search</button>
+                    </form>
+                </div>
+                <div class="hero-card" aria-label="Career statistics">
+                    <span class="hero-card-label">This week</span>
+                    <strong>1,240+</strong>
+                    <p>new opportunities</p>
+                    <div class="avatar-row" aria-hidden="true"><span>AB</span><span>MK</span><span>RS</span><span>+9k</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="jobs">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Explore opportunities</p>
+                    <h2>Recommended for you</h2>
+                </div>
+                <div class="filter-row" aria-label="Job filters">
+                    <button class="filter active" type="button" data-category="All">All</button>
+                    <button class="filter" type="button" data-category="Technology">Technology</button>
+                    <button class="filter" type="button" data-category="Design">Design</button>
+                    <button class="filter" type="button" data-category="Business">Business</button>
+                </div>
+                <p id="search-status" class="search-status" aria-live="polite"></p>
+                <div class="job-grid" id="job-grid" aria-live="polite"></div>
+            </div>
+        </section>
+
+        <section class="section companies" id="companies">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">Hiring partners</p>
+                    <h2>Companies growing with talent</h2>
+                </div>
+                <div class="company-grid">
+                    <div>Northstar</div><div>Loop Studio</div><div>Acme</div><div>Vertex</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="resources">
+            <div class="container resource-grid">
+                <div>
+                    <p class="eyebrow">Career resources</p>
+                    <h2>Prepare, apply, and succeed</h2>
+                    <p>Use practical guides to improve your resume, portfolio, and interview readiness.</p>
+                </div>
+                <div class="resource-card"><strong>01</strong><h3>Resume checklist</h3><p>Present skills and experience clearly.</p></div>
+                <div class="resource-card"><strong>02</strong><h3>Interview guide</h3><p>Practice common questions confidently.</p></div>
+            </div>
+        </section>
+
+        <section class="section apply-section" id="apply">
+            <div class="container apply-grid">
+                <div>
+                    <p class="eyebrow">Get started</p>
+                    <h2>Join the opportunity list</h2>
+                    <p>Tell us what you are looking for.</p>
+                </div>
+                <form id="application-form" novalidate>
+                    <label for="name">Full name</label>
+                    <input id="name" name="name" type="text" required>
+                    <label for="email">Email address</label>
+                    <input id="email" name="email" type="email" required>
+                    <label for="interest">Area of interest</label>
+                    <select id="interest" name="interest" required>
+                        <option value="">Select an area</option>
+                        <option>Technology</option>
+                        <option>Design</option>
+                        <option>Business</option>
+                    </select>
+                    <button type="submit">Submit interest</button>
+                    <p id="form-message" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>CareerBridge</p>
+            <p>Final Project · Diksha Gaonkar</p>
+        </div>
+    </footer>
+    <script src="script.js?v=2"></script>
+</body>
+</html>
